@@ -1,0 +1,8 @@
+{
+    "EPOCHS_AMMOUNT": 0,
+    "SEQ_LENGTH": 128,
+    "TEMPERATURE": 0.8,
+    "LEARNING_RATE": 0.05,
+    "HIDDEN_SIZE": 8,
+    "EMBED_SIZE": 4
+}
